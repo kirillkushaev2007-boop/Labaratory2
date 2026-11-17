@@ -1,3 +1,4 @@
+mermaid ```
 classDiagram
   class ClientInput{
     -Scanner scanner
@@ -26,3 +27,4 @@ classDiagram
   Main --> Parsing 
   Main --> OpenerBrowser
   Parsing --> SearchResult
+``
