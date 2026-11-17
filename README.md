@@ -1,4 +1,3 @@
-```mermaid
 classDiagram
   class ClientInput{
     -Scanner scanner
@@ -15,12 +14,15 @@ classDiagram
     -int pageId
     -String snippet
   }
+  class OpenerBrowser{
+    +boolean openBrowser(String pageId)
+  }
   class Main{
     +main(String[] args)
   }
 
   Main --> ClientInput
   Main --> MessageAPI
-  Main --> Parsing
+  Main --> Parsing 
+  Main --> OpenerBrowser
   Parsing --> SearchResult
-```
