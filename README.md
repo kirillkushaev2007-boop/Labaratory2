@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
   class ClientInput{
     -Scanner scanner
@@ -22,3 +23,4 @@ classDiagram
   Main --> MessageAPI
   Main --> Parsing
   Parsing --> SearchResult
+```
