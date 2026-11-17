@@ -21,7 +21,7 @@ classDiagram
 
     class SearchResult {
         -String title
-        -int pageId
+        -String pageId
         -String snippet
     }
 
@@ -31,7 +31,7 @@ classDiagram
     }
 
     class OpenerBrowser {
-        +boolean openBrowser(int pageId)
+        +boolean openBrowser(String pageId)
     }
 
     Main --> ClientInput
