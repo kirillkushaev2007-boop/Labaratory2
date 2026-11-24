@@ -23,11 +23,11 @@ classDiagram
         -String title
         -String pageId
         -String snippet
+        +String toString
     }
 
     class ConsoleOutput {
         +void printResults(List~SearchResult~ results)
-        +void printError(String message)
     }
 
     class OpenerBrowser {
