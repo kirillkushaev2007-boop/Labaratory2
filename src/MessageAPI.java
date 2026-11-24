@@ -18,7 +18,11 @@ public class MessageAPI {
         }
         String url= BASE_URL +query;
         HttpClient client = HttpClient.newHttpClient();
-        HttpRequest request = HttpRequest.newBuilder(URI.create(url)).GET().build();
+        HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create(url))
+                .header("User-Agent", "Labaratory2App/1.0 (student@example.com)")
+                .GET()
+                .build();
 
         try{
             HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
